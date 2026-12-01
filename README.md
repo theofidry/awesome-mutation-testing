@@ -403,6 +403,8 @@ Publication titles retain their original spelling. Entries link to DOI or publis
 * [atodorov/mutation-testing-in-patterns](https://github.com/atodorov/mutation-testing-in-patterns)
     * Practical examples of software and testing patterns related to mutation testing [Mutation Testing in Patterns](http://mutation-testing-patterns.rtfd.io)
 
+* [JavaScript guard mutation example](https://github.com/vicatnight/storefront-regression-lab/blob/main/quantity-save-review/REPORT.md) - A Node.js harness detects two intentionally removed guards in a pinned cart method using controlled promises and DOM doubles.
+
 ## Tutorials
 
 * [Mutation Testing Workshop with mutmut (Python)](https://github.com/boxed/mutation-testing-workshop)
