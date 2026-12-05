@@ -84,6 +84,7 @@ This repository catalogues mutation-testing tools, publications, talks, tutorial
   * [testtruth](https://github.com/T4LEL/testtruth) - A tool that compares mutation results before and after a Git diff to detect weakened JavaScript and TypeScript tests.
   * [oxmutate](https://github.com/ofri-peretz/burgee/tree/main/packages/oxmutate) - A mutation-testing tool for JavaScript and TypeScript on the oxc engine that runs mutants inside the project's own Vitest and reads an existing Stryker configuration.
   * [Mootant](https://github.com/azat-io/mootant) - A mutation-testing tool for JavaScript and TypeScript built on the oxc parser: precise mutants, batch runs inside one test process, and an agent skill that writes the missing tests.
+  * [MutantGate](https://github.com/luckystore1/mutantgate) - A tool that limits a StrykerJS run to the lines a pull request changed, using `git diff` against the merge base, and reports a mutation score and the surviving mutants for those lines only. Runs as a CLI, a GitHub Action or an MCP server.
 * Kotlin
   * [Mutant Kraken](https://github.com/JosueMolinaMorales/mutant-kraken)
   * [mutflow](https://github.com/anschnapp/mutflow) - A Kotlin library that performs mutation testing within the test suite after a single compilation.
