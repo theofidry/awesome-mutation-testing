@@ -84,7 +84,6 @@ This repository catalogues mutation-testing tools, publications, talks, tutorial
   * [testtruth](https://github.com/T4LEL/testtruth) - A tool that compares mutation results before and after a Git diff to detect weakened JavaScript and TypeScript tests.
   * [oxmutate](https://github.com/ofri-peretz/burgee/tree/main/packages/oxmutate) - A mutation-testing tool for JavaScript and TypeScript on the oxc engine that runs mutants inside the project's own Vitest and reads an existing Stryker configuration.
   * [Mootant](https://github.com/azat-io/mootant) - A mutation-testing tool for JavaScript and TypeScript built on the oxc parser: precise mutants, batch runs inside one test process, and an agent skill that writes the missing tests.
-  * [MutantGate](https://github.com/luckystore1/mutantgate) - A tool that limits a StrykerJS run to the lines a pull request changed, using `git diff` against the merge base, and reports a mutation score and the surviving mutants for those lines only. Runs as a CLI, a GitHub Action or an MCP server.
 * Kotlin
   * [Mutant Kraken](https://github.com/JosueMolinaMorales/mutant-kraken)
   * [mutflow](https://github.com/anschnapp/mutflow) - A Kotlin library that performs mutation testing within the test suite after a single compilation.
@@ -149,6 +148,7 @@ Tools that are not mutation-testing tools themselves, but apply the same loop to
 * [mutagate](https://github.com/keyboardsamurai/mutagate) - An agent skill that runs PIT, StrykerJS, mutmut, gomutants or Stryker.NET on the code a coding agent's new test covers, and blocks the agent's task completion while the mutation score is below a threshold.
 * [delivery-verifier](https://github.com/clean99/delivery-verifier) - Checks whether a regression test fails with the actual code change reverted and passes with it applied, using separate Git worktrees rather than generated mutants. CLI and GitHub Action for pytest, unittest, node:test and Vitest.
 * [Bite](https://github.com/connabyss/bite) - Takes each recent bug-fix commit back out of a copy of the project and runs its tests, reporting which fixes no test notices. Works with pytest, npm test, cargo, go, dotnet, Maven and Gradle.
+* [MutantGate](https://github.com/luckystore1/mutantgate) - A wrapper around StrykerJS that limits a run to the lines a pull request changed, using `git diff` against the merge base, and reports the mutation score and surviving mutants for those lines only. Runs as a CLI, a GitHub Action or an MCP server.
 
 ## Publications
 
