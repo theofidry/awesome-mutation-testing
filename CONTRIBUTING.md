@@ -24,6 +24,8 @@ Place tools under their primary language or platform. Use the following format:
 * [Tool name](https://example.com/tool) - Concise description of its purpose or distinguishing feature.
 ```
 
+Only tools that perform mutation testing belong under a language or platform. A tool that builds on mutation testing, consumes its results or applies the same idea to something other than code, such as a test-quality dashboard or a mutation-based fuzzer, belongs under **Related tools** instead. If you are unsure which section fits, say so in the pull request.
+
 Related documentation, publications, and reproduction packages may be nested beneath the tool:
 
 ```markdown
@@ -82,6 +84,14 @@ When a link stops working:
 * If no live source remains, an established web archive may be used when appropriate.
 * Do not remove a historically useful entry solely because its original URL is unavailable; mention the unavailable source in the pull request so that alternatives can be considered.
 * Do not replace an unavailable source with an unauthorised copy.
+
+## Authorship
+
+Please write and commit your contribution yourself. Commits authored by an AI agent, or carrying an AI co-author trailer, will not be merged.
+
+This catalogue is small, and its value lies in people choosing what deserves a place in it. Each commit records who found a resource and vouched for it, and that history is worth keeping readable and human. A contribution here is usually a single line, so an agent saves little effort while adding noise to the history and to the review.
+
+You are welcome to use any tool that helps you find or check a resource. The entry, the commit and the pull request should still be your own.
 
 ## Pull requests
 
