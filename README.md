@@ -132,6 +132,7 @@ This repository catalogues mutation-testing tools, publications, talks, tutorial
   * [boggart](https://github.com/squaresLab/boggart) - A lightweight, extensible, language-independent mutation-testing framework.
   * [Mutahunter](https://github.com/codeintegrity-ai/mutahunter) - An open-source, language-agnostic mutation-testing tool.
   * [Bough](https://github.com/CodeEnPlace/bough) - A polyglot incremental mutation-testing tool.
+  * [RedMachine](https://redmachine.dev) - Mutation testing narrowed to the lines of one git change, for Rust, Python, JavaScript, TypeScript, Go and Swift. Paid, closed source.
 
 ## Visualisation Tools
 
