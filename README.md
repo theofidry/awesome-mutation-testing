@@ -62,6 +62,7 @@ This repository catalogues mutation-testing tools, publications, talks, tutorial
   * [Gooze](https://github.com/gooze-dev/gooze)
     * [Gooze Language Server](https://github.com/gooze-dev/goozels)
     * [Gooze Claude Code plugin](https://gooze.dev/docs/claude-code)
+  * [trysquare](https://github.com/ravistakumar/trysquare) - A mutation-testing tool for Go that mutates only the lines a change adds or modifies, and reports existing tests that the change edited, removed or skipped.
 * Groovy
   * [Arcmutate](https://docs.arcmutate.com/docs/groovy.html) - Commercial extension to PIT that adds support for Groovy Lang
 * Haskell
