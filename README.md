@@ -85,6 +85,8 @@ This repository catalogues mutation-testing tools, publications, talks, tutorial
   * [testtruth](https://github.com/T4LEL/testtruth) - A tool that compares mutation results before and after a Git diff to detect weakened JavaScript and TypeScript tests.
   * [oxmutate](https://github.com/ofri-peretz/burgee/tree/main/packages/oxmutate) - A mutation-testing tool for JavaScript and TypeScript on the oxc engine that runs mutants inside the project's own Vitest and reads an existing Stryker configuration.
   * [Mootant](https://github.com/mootantjs/mootant) - A mutation-testing tool for JavaScript and TypeScript built on the oxc parser: precise mutants, batch runs inside one test process, and an agent skill that writes the missing tests.
+  * [Fallow](https://github.com/fallow-rs/fallow) - A Rust-based static analyser for JavaScript and TypeScript with opt-in mutation testing (`fallow mutation`) scoped to changed lines by default, supporting Vitest, `node:test` and `bun test`.
+    * [Fallow mutation testing documentation](https://fallow.tools/docs/analysis/mutation/)
 * Kotlin
   * [Mutant Kraken](https://github.com/JosueMolinaMorales/mutant-kraken)
   * [mutflow](https://github.com/anschnapp/mutflow) - A Kotlin library that performs mutation testing within the test suite after a single compilation.
