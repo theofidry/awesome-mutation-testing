@@ -136,6 +136,7 @@ This repository catalogues mutation-testing tools, publications, talks, tutorial
   * [Mutahunter](https://github.com/codeintegrity-ai/mutahunter) - An open-source, language-agnostic mutation-testing tool.
   * [Bough](https://github.com/CodeEnPlace/bough) - A polyglot incremental mutation-testing tool.
   * [RedMachine](https://redmachine.dev) - Mutation testing narrowed to the lines of one git change, for Rust, Python, JavaScript, TypeScript, Go and Swift. Paid, closed source.
+  * [seeitfail](https://github.com/Marshal-GG/seeitfail) - Mutation testing with mutants written by hand: each spec names one exact edit, the command that should catch it and the failure it must show. Works with any language and test runner.
 
 ## Visualisation Tools
 
