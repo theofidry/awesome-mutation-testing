@@ -50,12 +50,12 @@ This repository catalogues mutation-testing tools, publications, talks, tutorial
   * [mutant](https://github.com/jstepien/mutant)
 * Crystal
   * [crytic](https://github.com/hanneskaeufler/crytic)
+* Dart
+    * [mutation_test](https://github.com/domohuhn/mutation-test) - A mutation testing tool for Dart and other languages that runs your test command against mutated source files.
 * Elixir
   * [Mutation](https://github.com/JordiPolo/mutation)
 * Erlang
   * [Muterl](https://github.com/parsifal-47/muterl)
-* Dart
-    * [mutation_test](https://github.com/domohuhn/mutation-test) - A mutation testing tool for Dart and other languages that runs your test command against mutated source files.
 * Go
   * [go-mutesting](https://github.com/jonbaldie/go-mutesting)
   * [Ooze](https://github.com/gtramontina/ooze)
