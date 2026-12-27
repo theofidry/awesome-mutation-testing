@@ -100,6 +100,7 @@ This repository catalogues mutation-testing tools, publications, talks, tutorial
   * [Cosmic Ray](https://github.com/sixty-north/cosmic-ray)
   * [mutmut](https://github.com/boxed/mutmut)
   * [qikly](https://github.com/gal-a/qikly) - Plants one fault at a time in Python code and reports which ones the test suite misses, each as a question about the code's intended behaviour.
+  * [contract-mutate-rt](https://github.com/Zdgsd/rattle-pm) - Mutation testing for *contracts*: drop or weaken each clause of a Rattle function's contract, rebuild, let the prover verdict. The only mutation tool that mutates the guarantee itself. (Python 3, needs Bazel)
 * R
   * [mutator](https://github.com/PRL-PRG/mutator)
   * [muttest](https://github.com/jakubsob/muttest) - A mutation-testing tool for assessing test assertions in R.
