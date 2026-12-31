@@ -89,6 +89,7 @@ This repository catalogues mutation-testing tools, publications, talks, tutorial
   * [Mootant](https://github.com/mootantjs/mootant) - A mutation-testing tool for JavaScript and TypeScript built on the oxc parser: precise mutants, batch runs inside one test process, and an agent skill that writes the missing tests.
   * [Fallow](https://github.com/fallow-rs/fallow) - A Rust-based static analyser for JavaScript and TypeScript with opt-in mutation testing (`fallow mutation`) scoped to changed lines by default, supporting Vitest, `node:test` and `bun test`.
     * [Fallow mutation testing documentation](https://fallow.tools/docs/analysis/mutation/)
+  * [VeriSeal Proof-of-Kill](https://github.com/physmat-lab/veriseal-action) - A zero-dependency CLI & GitHub Action for JavaScript, TypeScript, Python, Rust, Go, and Solidity with Git-diff scoping, a same-channel harmless comment canary to block Quine source-hash cheats, idempotent PR comments, and optional RFC 6962 + OpenTimestamps offline receipts.
 * Kotlin
   * [Mutant Kraken](https://github.com/JosueMolinaMorales/mutant-kraken)
   * [mutflow](https://github.com/anschnapp/mutflow) - A Kotlin library that performs mutation testing within the test suite after a single compilation.
